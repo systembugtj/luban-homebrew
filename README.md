@@ -48,7 +48,6 @@ brew "<formula>"
 | Formula | 说明 |
 |---------|------|
 | **gopdf** | [gopdfjs/gopdf-cli](https://github.com/gopdfjs/gopdf-cli) — local PDF CLI (compress, analyze, OCR, MCP). Until `@gopdfjs/pdf-cli` is published to npm, install from `main` with `brew install --HEAD systembugtj/luban-homebrew/gopdf`. |
-| **gopdf** | [gopdfjs/gopdf-cli](https://github.com/gopdfjs/gopdf-cli) — local PDF CLI (compress, analyze, OCR, MCP). npm 发布前：`brew install --HEAD systembugtj/luban-homebrew/gopdf` |
 
 ## 发布到 GitHub
 
